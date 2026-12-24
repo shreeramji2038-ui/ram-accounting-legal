@@ -1,4 +1,4 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -157,4 +157,206 @@
     }
 
     .privacy p {
-      max-width: 750
+      max-width: 750px;
+      margin: auto;
+      color: #596579;
+    }
+
+    .privacy a {
+      color: #174b91;
+      font-weight: bold;
+    }
+
+    .contact {
+      padding: 45px 8%;
+      text-align: center;
+      background: white;
+    }
+
+    .contact h2 {
+      color: #142443;
+      margin-bottom: 12px;
+    }
+
+    .contact a {
+      color: #174b91;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #101d38;
+      color: #d7deea;
+      padding: 30px 8%;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer a {
+      color: #e7b64c;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav a {
+        margin: 0 8px;
+      }
+
+      .hero {
+        padding: 70px 6%;
+      }
+
+      .section {
+        padding: 50px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    RAM <span>ACCOUNTING</span>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+
+    <h1>RAM <span>Accounting</span></h1>
+
+    <h2>Smart Business. Clear Accounting.</h2>
+
+    <p>
+      RAM Accounting is a business accounting application
+      designed to help users manage financial records,
+      transactions, parties, balances and financial reports
+      in one organized place.
+    </p>
+
+  </section>
+
+  <section class="section" id="features">
+
+    <h2>RAM Accounting Features</h2>
+
+    <p class="section-intro">
+      Manage your day-to-day accounting activities with
+      a simple, structured and professional experience.
+    </p>
+
+    <div class="features">
+
+      <div class="feature">
+        <div class="icon">📒</div>
+        <h3>Accounting Entries</h3>
+        <p>
+          Record and organize business transactions
+          and accounting vouchers.
+        </p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">👥</div>
+        <h3>Party Management</h3>
+        <p>
+          Maintain party details, account balances
+          and transaction history.
+        </p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">📊</div>
+        <h3>Financial Reports</h3>
+        <p>
+          Review financial information through
+          structured accounting reports.
+        </p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">☁️</div>
+        <h3>Google Drive Backup</h3>
+        <p>
+          Connect your Google Account to manage
+          application backup files in your own Drive.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="privacy" id="privacy">
+
+    <h2>Privacy & Data Protection</h2>
+
+    <p>
+      RAM Accounting respects user privacy.
+      The application uses account authentication
+      to provide access to its services.
+      When users choose to connect Google Drive,
+      the application uses the requested Google
+      permissions to manage its backup files.
+      Please read our
+      <a href="privacy.html">Privacy Policy</a>
+      for information about data handling and privacy.
+    </p>
+
+  </section>
+
+  <section class="contact" id="contact">
+
+    <h2>Contact RAM Accounting</h2>
+
+    <p>
+      For application and privacy-related enquiries,
+      contact us at:
+    </p>
+
+    <p style="margin-top: 12px;">
+      <a href="mailto:shreeramji2038@gmail.com">
+        shreeramji2038@gmail.com
+      </a>
+    </p>
+
+    <p style="margin-top: 10px;">
+      Official Website:
+      <a href="https://ramaccouting.shop/">
+        ramaccouting.shop
+      </a>
+    </p>
+
+  </section>
+
+</main>
+
+<footer>
+
+  <p>© 2026 RAM Accounting. All rights reserved.</p>
+
+  <p style="margin-top: 12px;">
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="mailto:shreeramji2038@gmail.com">Contact</a>
+  </p>
+
+</footer>
+
+</body>
+</html>
