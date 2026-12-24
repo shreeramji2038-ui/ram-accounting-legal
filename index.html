@@ -1,16 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="RAM Accounting is a business accounting application for managing financial records, transactions, parties, balances, reports and Google Drive backups.">
+  <meta name="description" content="RAM Accounting is a business accounting and bookkeeping application for managing sales, purchases, receipts, payments, parties, ledgers, financial statements and Google Drive backups.">
 
   <meta name="application-name" content="RAM Accounting">
   <meta name="author" content="RAM Accounting">
 
-  <title>RAM Accounting | Official Website</title>
+  <title>RAM Accounting - Official Accounting Software Website</title>
 
   <style>
     * {
@@ -27,7 +26,7 @@
       font-family: Arial, Helvetica, sans-serif;
       color: #172033;
       background: #f7f9fc;
-      line-height: 1.6;
+      line-height: 1.7;
     }
 
     header {
@@ -54,7 +53,7 @@
     nav a {
       color: white;
       text-decoration: none;
-      margin-left: 22px;
+      margin-left: 20px;
       font-size: 14px;
     }
 
@@ -65,7 +64,7 @@
     .hero {
       background: linear-gradient(135deg, #101d38, #243e69);
       color: white;
-      padding: 95px 8%;
+      padding: 90px 8%;
       text-align: center;
     }
 
@@ -83,11 +82,10 @@
       font-size: clamp(20px, 3vw, 28px);
       margin-bottom: 22px;
       font-weight: 500;
-      color: #ffffff;
     }
 
     .hero p {
-      max-width: 720px;
+      max-width: 780px;
       margin: auto;
       color: #e0e7f2;
       font-size: 17px;
@@ -105,7 +103,7 @@
     }
 
     .section-intro {
-      max-width: 720px;
+      max-width: 780px;
       margin: 0 auto 35px;
       color: #667085;
     }
@@ -123,11 +121,6 @@
       border-radius: 12px;
       border: 1px solid #e8edf5;
       text-align: left;
-      transition: transform 0.2s ease;
-    }
-
-    .feature:hover {
-      transform: translateY(-4px);
     }
 
     .feature h3 {
@@ -145,24 +138,60 @@
       margin-bottom: 12px;
     }
 
-    .privacy {
+    .purpose {
+      background: white;
+    }
+
+    .purpose-content {
+      max-width: 850px;
+      margin: auto;
+      text-align: left;
+      color: #596579;
+    }
+
+    .purpose-content h3 {
+      color: #172b50;
+      margin: 24px 0 8px;
+    }
+
+    .purpose-content ul {
+      padding-left: 24px;
+      margin-top: 12px;
+    }
+
+    .purpose-content li {
+      margin-bottom: 8px;
+    }
+
+    .google-section {
       background: #edf2f8;
-      padding: 45px 8%;
+    }
+
+    .google-content {
+      max-width: 850px;
+      margin: auto;
+      text-align: left;
+      color: #596579;
+    }
+
+    .google-content h3 {
+      color: #172b50;
+      margin: 22px 0 8px;
+    }
+
+    .privacy {
+      background: white;
       text-align: center;
     }
 
-    .privacy h2 {
-      color: #142443;
-      margin-bottom: 15px;
-    }
-
     .privacy p {
-      max-width: 750px;
+      max-width: 800px;
       margin: auto;
       color: #596579;
     }
 
-    .privacy a {
+    .privacy a,
+    .google-content a {
       color: #174b91;
       font-weight: bold;
     }
@@ -170,7 +199,7 @@
     .contact {
       padding: 45px 8%;
       text-align: center;
-      background: white;
+      background: #edf2f8;
     }
 
     .contact h2 {
@@ -205,15 +234,15 @@
       }
 
       nav a {
-        margin: 0 8px;
+        margin: 0 7px;
       }
 
       .hero {
-        padding: 70px 6%;
+        padding: 65px 6%;
       }
 
       .section {
-        padding: 50px 6%;
+        padding: 48px 6%;
       }
     }
   </style>
@@ -229,6 +258,8 @@
   <nav>
     <a href="#home">Home</a>
     <a href="#features">Features</a>
+    <a href="#purpose">Purpose</a>
+    <a href="#google-drive">Google Drive</a>
     <a href="#privacy">Privacy</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -243,10 +274,11 @@
     <h2>Smart Business. Clear Accounting.</h2>
 
     <p>
-      RAM Accounting is a business accounting application
-      designed to help users manage financial records,
-      transactions, parties, balances and financial reports
-      in one organized place.
+      RAM Accounting is a business accounting and bookkeeping
+      application designed to help individuals and businesses
+      record financial transactions, manage parties and ledgers,
+      monitor account balances and review financial statements
+      through one organized application.
     </p>
 
   </section>
@@ -256,8 +288,9 @@
     <h2>RAM Accounting Features</h2>
 
     <p class="section-intro">
-      Manage your day-to-day accounting activities with
-      a simple, structured and professional experience.
+      RAM Accounting provides tools for organizing daily
+      business accounting activities and maintaining
+      financial records.
     </p>
 
     <div class="features">
@@ -266,8 +299,8 @@
         <div class="icon">📒</div>
         <h3>Accounting Entries</h3>
         <p>
-          Record and organize business transactions
-          and accounting vouchers.
+          Create and maintain sales, purchase, receipt,
+          payment, contra and journal voucher records.
         </p>
       </div>
 
@@ -275,8 +308,17 @@
         <div class="icon">👥</div>
         <h3>Party Management</h3>
         <p>
-          Maintain party details, account balances
-          and transaction history.
+          Maintain customer and supplier information,
+          account balances and transaction histories.
+        </p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">📚</div>
+        <h3>Ledger Management</h3>
+        <p>
+          Organize ledger accounts and maintain
+          financial records under accounting groups.
         </p>
       </div>
 
@@ -284,8 +326,17 @@
         <div class="icon">📊</div>
         <h3>Financial Reports</h3>
         <p>
-          Review financial information through
-          structured accounting reports.
+          Review Trial Balance, Balance Sheet,
+          Profit and Loss statements and ledger reports.
+        </p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">⏰</div>
+        <h3>Payment Reminders</h3>
+        <p>
+          Manage payment due dates and party-wise
+          reminders for business follow-ups.
         </p>
       </div>
 
@@ -293,8 +344,8 @@
         <div class="icon">☁️</div>
         <h3>Google Drive Backup</h3>
         <p>
-          Connect your Google Account to manage
-          application backup files in your own Drive.
+          Connect a Google Account to manage
+          RAM Accounting backup files in Google Drive.
         </p>
       </div>
 
@@ -302,7 +353,117 @@
 
   </section>
 
-  <section class="privacy" id="privacy">
+  <section class="section purpose" id="purpose">
+
+    <h2>What Is RAM Accounting?</h2>
+
+    <div class="purpose-content">
+
+      <p>
+        RAM Accounting is an accounting software application
+        developed to help users manage everyday bookkeeping
+        and business financial records.
+      </p>
+
+      <h3>Application Purpose</h3>
+
+      <p>
+        The main purpose of RAM Accounting is to provide
+        an organized way to record business transactions,
+        maintain account information and understand
+        financial performance.
+      </p>
+
+      <h3>Accounting Activities</h3>
+
+      <ul>
+        <li>Recording sales and purchase transactions.</li>
+        <li>Recording receipts and payments.</li>
+        <li>Maintaining customer and supplier accounts.</li>
+        <li>Managing ledgers and accounting groups.</li>
+        <li>Reviewing balances and transaction histories.</li>
+        <li>Preparing accounting and financial reports.</li>
+        <li>Managing backup and restore operations.</li>
+      </ul>
+
+      <h3>Who Can Use RAM Accounting?</h3>
+
+      <p>
+        RAM Accounting is designed for individuals,
+        small businesses, traders and organizations
+        that need tools to organize their accounting
+        records and business transactions.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="section google-section" id="google-drive">
+
+    <h2>Google Drive Integration</h2>
+
+    <div class="google-content">
+
+      <p>
+        RAM Accounting offers an optional Google Drive
+        connection for application backup and restore
+        functionality.
+      </p>
+
+      <h3>Why Google Drive Access Is Requested</h3>
+
+      <p>
+        When a user chooses to connect a Google Account,
+        RAM Accounting requests the Google Drive permission
+        needed to create and manage files used by the
+        application.
+      </p>
+
+      <h3>How Google Drive Is Used</h3>
+
+      <ul>
+        <li>Creating RAM Accounting backup files.</li>
+        <li>Uploading application backup files to Google Drive.</li>
+        <li>Finding and downloading application backup files.</li>
+        <li>Restoring user backup data when requested.</li>
+      </ul>
+
+      <h3>Limited File Access</h3>
+
+      <p>
+        RAM Accounting requests the Google Drive
+        drive.file permission. This scope allows the
+        application to access files created by the app
+        or files specifically opened or shared with it.
+        It does not request unrestricted access to
+        every file in the user's Google Drive.
+      </p>
+
+      <h3>User Control</h3>
+
+      <p>
+        Connecting Google Drive is a user-initiated
+        action. Users can manage the application's
+        access through their Google Account security
+        settings.
+      </p>
+
+      <h3>Google Privacy Information</h3>
+
+      <p>
+        Google services are subject to Google's
+        applicable privacy policies and terms.
+        Please review our
+        <a href="privacy.html">RAM Accounting Privacy Policy</a>
+        for information about our data practices.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="section privacy" id="privacy">
 
     <h2>Privacy & Data Protection</h2>
 
@@ -310,12 +471,12 @@
       RAM Accounting respects user privacy.
       The application uses account authentication
       to provide access to its services.
-      When users choose to connect Google Drive,
-      the application uses the requested Google
-      permissions to manage its backup files.
-      Please read our
-      <a href="privacy.html">Privacy Policy</a>
-      for information about data handling and privacy.
+      Google Drive access is requested only when
+      users choose to connect their Google Account
+      for backup and restore functionality.
+      We explain our data handling practices in
+      our publicly available
+      <a href="privacy.html">Privacy Policy</a>.
     </p>
 
   </section>
@@ -325,8 +486,8 @@
     <h2>Contact RAM Accounting</h2>
 
     <p>
-      For application and privacy-related enquiries,
-      contact us at:
+      For application support, privacy questions
+      or other enquiries, contact:
     </p>
 
     <p style="margin-top: 12px;">
@@ -338,7 +499,14 @@
     <p style="margin-top: 10px;">
       Official Website:
       <a href="https://ramaccouting.shop/">
-        ramaccouting.shop
+        https://ramaccouting.shop/
+      </a>
+    </p>
+
+    <p style="margin-top: 10px;">
+      Privacy Policy:
+      <a href="https://ramaccouting.shop/privacy.html">
+        View Privacy Policy
       </a>
     </p>
 
@@ -348,7 +516,13 @@
 
 <footer>
 
-  <p>© 2026 RAM Accounting. All rights reserved.</p>
+  <p>
+    RAM Accounting - Official Website
+  </p>
+
+  <p>
+    © 2026 RAM Accounting. All rights reserved.
+  </p>
 
   <p style="margin-top: 12px;">
     <a href="index.html">Home</a>
@@ -360,3 +534,4 @@
 
 </body>
 </html>
+```
